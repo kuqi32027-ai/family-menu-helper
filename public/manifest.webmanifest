@@ -1,0 +1,18 @@
+{
+  "name": "家庭点菜小工具",
+  "short_name": "家庭点菜",
+  "description": "选择今日菜单，自动生成买菜清单。",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#fff3d7",
+  "theme_color": "#f97316",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
